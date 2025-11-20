@@ -2,4 +2,5 @@
 
 int main() {
   printf("tes");
+  printf("kepin ganteng");
 }
